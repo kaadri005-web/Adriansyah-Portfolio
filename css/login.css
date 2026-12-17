@@ -1,0 +1,145 @@
+
+/* Pengaturan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #080D18;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Container login */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Kartu login */
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: #111B2E;
+    padding: 35px 25px;
+    border-radius: 15px;
+    border: 1px solid #263750;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.login-card h1 {
+    text-align: center;
+    color: #38BDF8;
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+.login-card > p {
+    text-align: center;
+    color: #b8c4d6;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Form login */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #34445e;
+    border-radius: 8px;
+    background-color: #080D18;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #38BDF8;
+}
+
+/* Pesan kesalahan */
+.error-message {
+    color: #ff6b6b;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* Tombol login */
+.login-card form > button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563EB;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-card form > button:hover {
+    background-color: #1D4ED8;
+}
+
+/* Footer */
+.login-footer {
+    margin-top: 25px;
+    text-align: center;
+    color: #8493aa;
+    font-size: 12px;
+}
+
+/* Tampilan tablet dan desktop */
+@media (min-width: 768px) {
+    .login-card {
+        padding: 40px 35px;
+    }
+}
+
+/* Pembungkus input password */
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 100px;
+}
+
+/* Tombol tampilkan password */
+.password-wrapper button {
+    position: absolute;
+    right: 10px;
+    width: auto;
+    padding: 6px 10px;
+    border: none;
+    background: transparent;
+    color: #38BDF8;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.password-wrapper button:hover {
+    background: transparent;
+    color: #ffffff;
+}

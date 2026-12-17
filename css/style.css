@@ -1,0 +1,435 @@
+
+/* ==============================
+   PENGATURAN DASAR
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #080D18;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ==============================
+   NAVBAR
+================================= */
+
+header {
+    width: 100%;
+    background-color: #111B2E;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #38BDF8;
+}
+
+.nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav-menu a {
+    color: #cbd5e1;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #38BDF8;
+}
+
+.logout-button {
+    padding: 9px 16px;
+    border: 1px solid #38BDF8;
+    border-radius: 7px;
+    background: transparent;
+    color: #38BDF8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-button:hover {
+    background-color: #2563EB;
+    color: white;
+}
+
+/* ==============================
+   HERO SECTION
+================================= */
+
+.hero {
+    max-width: 1200px;
+    min-height: 600px;
+    margin: auto;
+    padding: 80px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-subtitle {
+    color: #38BDF8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38BDF8;
+}
+
+.hero h2 {
+    color: #cbd5e1;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    color: #aab8cc;
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    background-color: #2563EB;
+    color: white;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   FOTO PROFIL
+================================= */
+
+.hero-image {
+    width: 230px;
+    height: 230px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: 5px solid #38BDF8;
+    background-color: #111B2E;
+    box-shadow: 0 0 35px rgba(56, 189, 248, 0.2);
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
+}
+
+/* ==============================
+   PENGATURAN SECTION
+================================= */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 5%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading p {
+    color: #38BDF8;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin-top: 8px;
+}
+
+/* ==============================
+   ABOUT SECTION
+================================= */
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    background-color: #111B2E;
+    border: 1px solid #263750;
+    border-radius: 12px;
+    color: #cbd5e1;
+    text-align: center;
+}
+
+/* ==============================
+   SKILLS SECTION
+================================= */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 25px 15px;
+    background-color: #111B2E;
+    border: 1px solid #263750;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: #38BDF8;
+    transform: translateY(-5px);
+}
+
+/* ==============================
+   EDUCATION SECTION
+================================= */
+
+.education-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    background-color: #111B2E;
+    border-left: 4px solid #38BDF8;
+    border-radius: 10px;
+}
+
+.education-card h3 {
+    color: #38BDF8;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #cbd5e1;
+}
+
+.education-card span {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 5px 12px;
+    background-color: #1e3a5f;
+    color: #38BDF8;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* ==============================
+   ACHIEVEMENTS SECTION
+================================= */
+
+.achievements-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.achievement-card {
+    padding: 25px;
+    background-color: #111B2E;
+    border: 1px solid #263750;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.achievement-card:hover {
+    border-color: #38BDF8;
+    transform: translateY(-5px);
+}
+
+.achievement-card h3 {
+    color: #38BDF8;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.achievement-card p {
+    color: #cbd5e1;
+}
+
+/* ==============================
+   CONTACT SECTION
+================================= */
+
+.contact-content {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-content > p {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    margin-bottom: 15px;
+    padding: 20px;
+    background-color: #111B2E;
+    border: 1px solid #263750;
+    border-radius: 10px;
+}
+
+.contact-item h3 {
+    color: #38BDF8;
+    margin-bottom: 5px;
+}
+
+.contact-item a {
+    color: #cbd5e1;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: #38BDF8;
+}
+
+/* ==============================
+   FOOTER
+================================= */
+
+.footer {
+    padding: 25px 5%;
+    background-color: #111B2E;
+    color: #8493aa;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* ==============================
+   RESPONSIVE TABLET
+================================= */
+
+@media (max-width: 1023px) {
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .skills-container,
+    .achievements-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ==============================
+   RESPONSIVE MOBILE
+================================= */
+
+@media (max-width: 767px) {
+
+    .navbar {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .nav-menu {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 55px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    /* Ukuran foto profil pada mobile */
+    .hero-image {
+        width: 170px;
+        height: 170px;
+    }
+
+    .section {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .skills-container,
+    .achievements-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content,
+    .education-card,
+    .achievement-card {
+        padding: 22px;
+    }
+}
